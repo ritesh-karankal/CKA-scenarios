@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Pod
+metadata: 
+  name: warm-up
+  namespace: book-cka-hostpods
+spec:
+  containers:
+  - name: up
+    image: busybox:1.37.0
+    command:
+    - sh
+    - "-c"
+    - "echo hello"

@@ -1,0 +1,28 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: init-web
+  namespace: book-cka-pods
+spec:
+  containers:
+  - name: web
+    image: nginx:1.28.0
+    ports:
+    - containerPort: 80
+    volumeMounts:
+    - name: workdir
+      mountPath: /usr/share/nginx/html
+  initContainers:
+  - name: sam-init
+    image: busybox:1.37.0
+    command: 
+    - sh
+    - "-c"
+    - "echo 'hello world' > /work-dir/index.html"
+    volumeMounts:
+    - name: workdir 
+      mountPath: "/work-dir"
+  dnsPolicy: Default
+  volumes:
+  - name: workdir
+    emptyDir: {}

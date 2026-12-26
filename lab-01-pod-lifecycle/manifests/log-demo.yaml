@@ -1,0 +1,31 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: log-demo
+  namespace: book-cka-pods
+spec:
+  containers:
+  - name: writer
+    image: busybox:1.37.0
+    command:
+    - sh
+    - "-c"
+    - "while true; do echo 'learning Kubernetes' >> /logs/app.log; sleep 2; done"
+    volumeMounts:
+    - name: workdir
+      mountPath: /logs
+  initContainers:
+  - name: log-reader
+    image: busybox:1.37.0
+    restartPolicy: Always
+    command: 
+    - sh
+    - "-c"
+    - "touch /logs/app.log; tail -f /logs/app.log"
+    volumeMounts:
+    - name: workdir 
+      mountPath: "/logs"
+  dnsPolicy: Default
+  volumes:
+  - name: workdir
+    emptyDir: {} 

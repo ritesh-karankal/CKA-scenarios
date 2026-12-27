@@ -13,9 +13,10 @@ I number the labs in the order I solve them, so they don't match the book's scen
 
 | Lab | Topics | Book scenarios | Status |
 |---|---|---|---|
-| [Lab 1: Pod lifecycle](lab-01-pod-lifecycle/README.md) | Pods, init containers, sidecars, shared volumes | 2, 3, 4, 18 | Done |
-| [Lab 2: Static Pods and container logs](lab-02-static-pods-and-logs/README.md) | Static Pods, mirror Pods, logs from crashed containers | 7, 19 | Done |
-| Lab 3: Deployments and rollbacks | Create, update and roll back a Deployment | 12, 13, 14 | Next |
+| [Lab 1: Pod lifecycle](lab-07-pod-lifecycle/README.md) | Pods, init containers, sidecars, shared volumes | 2, 3, 4, 18 | Done |
+| [Lab 2: Static Pods and container logs](lab-08-static-pods-and-logs/README.md) | Static Pods, mirror Pods, logs from crashed containers | 7, 19 | Done |
+| [Lab 3: Deployments and rollbacks](lab-06-rollout-recovery/README.md) | Create, update and roll back a Deployment | 12, 13, 14 | Done |
+| Lab 11: Services and NetworkPolicy | Service types, reaching Pods by name, allowing or blocking traffic between Pods | 15, 21 | Next |
 
 ## How each lab is organised
 

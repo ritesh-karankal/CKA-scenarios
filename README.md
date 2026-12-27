@@ -11,12 +11,39 @@ I'm relearning Kubernetes from the basics by solving hands-on labs. For each one
 
 I number the labs in the order I solve them, so they don't match the book's scenario numbers.
 
-| Lab | Topics | Book scenarios | Status |
+## Labs
+
+**Progress:** 3 of 20 labs, 9 of 38 scenarios
+
+### Main labs
+
+| Lab | Topics | Scenarios | Status |
 |---|---|---|---|
-| [Lab 1: Pod lifecycle](lab-07-pod-lifecycle/README.md) | Pods, init containers, sidecars, shared volumes | 2, 3, 4, 18 | Done |
-| [Lab 2: Static Pods and container logs](lab-08-static-pods-and-logs/README.md) | Static Pods, mirror Pods, logs from crashed containers | 7, 19 | Done |
-| [Lab 3: Deployments and rollbacks](lab-06-rollout-recovery/README.md) | Create, update and roll back a Deployment | 12, 13, 14 | Done |
-| Lab 11: Services and NetworkPolicy | Service types, reaching Pods by name, allowing or blocking traffic between Pods | 15, 21 | Next |
+| [01 kubeadm-bootstrap](https://killercoda.com/saiyampathak/course/book-labs/01-kubeadm-bootstrap) | Create a cluster with kubeadm | 1 | To do |
+| [02 cluster-upgrade](https://killercoda.com/saiyampathak/course/book-labs/02-cluster-upgrade) | Upgrade a cluster | 10 | To do |
+| [03 etcd-recovery](https://killercoda.com/saiyampathak/course/book-labs/03-etcd-recovery) | etcd backup and restore | 11 | To do |
+| [04 worker-operations](https://killercoda.com/saiyampathak/course/book-labs/04-worker-operations) | NotReady worker, cordon and drain | 20, 23 | To do |
+| [05 scheduling](https://killercoda.com/saiyampathak/course/book-labs/05-scheduling) | Node selectors, Pod affinity, one Pod per node | 5, 6, 9, 16 | To do |
+| [06 rollout-recovery](https://killercoda.com/saiyampathak/course/book-labs/06-rollout-recovery) | Deployments, updates, rollbacks | 12, 13, 14 | [Done](lab-06-rollout-recovery/README.md) |
+| [07 pod-lifecycle](https://killercoda.com/saiyampathak/course/book-labs/07-pod-lifecycle) | Pods, init containers, sidecars, shared volumes | 2, 3, 4, 18 | [Done](lab-07-pod-lifecycle/README.md) |
+| [08 static-pods-logs](https://killercoda.com/saiyampathak/course/book-labs/08-static-pods-logs) | Static Pods, container logs | 7, 19 | [Done](lab-08-static-pods-logs/README.md) |
+| [09 metrics-autoscaling](https://killercoda.com/saiyampathak/course/book-labs/09-metrics-autoscaling) | Memory usage, Horizontal Pod Autoscaler | 8, 31 | To do |
+| [10 probes-configuration](https://killercoda.com/saiyampathak/course/book-labs/10-probes-configuration) | ConfigMaps, Secrets, probes | 26, 32 | To do |
+| [11 services-networkpolicy](https://killercoda.com/saiyampathak/course/book-labs/11-services-networkpolicy) | Services, NetworkPolicy | 15, 21 | Next |
+| [12 csi-volumes](https://killercoda.com/saiyampathak/course/book-labs/12-csi-volumes) | Persistent storage, growing a volume | 17, 25 | To do |
+| [13 helm-certificates](https://killercoda.com/saiyampathak/course/book-labs/13-helm-certificates) | Helm, CRDs and operators | 28, 30 | To do |
+| [14 gateway-ingress](https://killercoda.com/saiyampathak/course/book-labs/14-gateway-ingress) | Gateway API, Ingress, TLS | 33, 34 | To do |
+
+### More labs
+
+| Lab | Topics | Scenarios | Status |
+|---|---|---|---|
+| [01 rbac](https://killercoda.com/saiyampathak/course/book-labs/01-rbac) | ServiceAccounts and permissions | 22, 24 | To do |
+| [02 service-repair](https://killercoda.com/saiyampathak/course/book-labs/02-service-repair) | Fix Services, DNS and a broken app | 35, 38 | To do |
+| [03 kustomize](https://killercoda.com/saiyampathak/course/book-labs/03-kustomize) | Kustomize overlays | 29 | To do |
+| [04 persistent-volume](https://killercoda.com/saiyampathak/course/book-labs/04-persistent-volume) | Local volumes, reclaim policy | 36 | To do |
+| [05 ha-control-plane](https://killercoda.com/saiyampathak/course/book-labs/05-ha-control-plane) | Highly available control plane | 27 | To do |
+| [06 api-repair](https://killercoda.com/saiyampathak/course/book-labs/06-api-repair) | Repair the API server | 37 | To do |
 
 ## How each lab is organised
 

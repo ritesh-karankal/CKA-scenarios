@@ -1,4 +1,4 @@
-# Lab 3: Deployments and rollbacks
+# Lab 06: Deployments and rollbacks
 
 [Open the lab on Killercoda](https://killercoda.com/saiyampathak/course/book-labs/06-rollout-recovery) · Namespace: `book-cka-rollout` · [Back to all labs](../README.md)
 

@@ -1,4 +1,4 @@
-# Lab 1: Pod lifecycle
+# Lab 07: Pod lifecycle
 
 [Open the lab on Killercoda](https://killercoda.com/saiyampathak/course/book-labs/07-pod-lifecycle) · Namespace: `book-cka-pods` · [Back to all labs](../README.md)
 
@@ -19,7 +19,7 @@ cat ~/book-labs/cka-07-pod-lifecycle/image.txt
 ```
 
 **What I learned**
-- Forgot `kubectl run` creates a Pod. `kubectl create pod` does not exist. This silly mistake humbled me at start. LOL
+- `kubectl run` creates a Pod. `kubectl create pod` does not exist. 
 - `grep` searches text, but `jsonpath` follows a path. `containers` is a list, so it needs `[0]`.
 - Without `-n`, my Pod went to the `default` namespace.
 -  `>` replaces a file's content and `>>` appends to the file.
@@ -194,7 +194,7 @@ spec:
     command:
     - sh
     - "-c"
-    - "echo 'Hello from c1 container' > /work/c1.txt"
+    - "echo 'Hello from c1 container.' > /work/c1.txt"
     volumeMounts:
     - name: workdir
       mountPath: /work

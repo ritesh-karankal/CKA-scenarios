@@ -1,4 +1,4 @@
-# Lab 2: Static Pods and container logs
+# Lab 08: Static Pods and container logs
 
 [Open the lab on Killercoda](https://killercoda.com/saiyampathak/course/book-labs/08-static-pods-logs) · Namespace: `book-cka-hostpods` · [Back to all labs](../README.md)
 

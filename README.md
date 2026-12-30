@@ -28,8 +28,8 @@ I number the labs in the order I solve them, so they don't match the book's scen
 | [07 pod-lifecycle](https://killercoda.com/saiyampathak/course/book-labs/07-pod-lifecycle) | Pods, init containers, sidecars, shared volumes | 2, 3, 4, 18 | [Done](lab-07-pod-lifecycle/README.md) |
 | [08 static-pods-logs](https://killercoda.com/saiyampathak/course/book-labs/08-static-pods-logs) | Static Pods, container logs | 7, 19 | [Done](lab-08-static-pods-logs/README.md) |
 | [09 metrics-autoscaling](https://killercoda.com/saiyampathak/course/book-labs/09-metrics-autoscaling) | Memory usage, Horizontal Pod Autoscaler | 8, 31 | To do |
-| [10 probes-configuration](https://killercoda.com/saiyampathak/course/book-labs/10-probes-configuration) | ConfigMaps, Secrets, probes | 26, 32 | To do |
-| [11 services-networkpolicy](https://killercoda.com/saiyampathak/course/book-labs/11-services-networkpolicy) | Services, NetworkPolicy | 15, 21 | Next |
+| [10 probes-configuration](https://killercoda.com/saiyampathak/course/book-labs/10-probes-configuration) | ConfigMaps, Secrets, probes | 26, 32 | [Done](lab-10-probes-configuration/README.md) |
+| [11 services-networkpolicy](https://killercoda.com/saiyampathak/course/book-labs/11-services-networkpolicy) | Services, NetworkPolicy | 15, 21 | [Done](lab-11-services-networkpolicy/README.md)  |
 | [12 csi-volumes](https://killercoda.com/saiyampathak/course/book-labs/12-csi-volumes) | Persistent storage, growing a volume | 17, 25 | To do |
 | [13 helm-certificates](https://killercoda.com/saiyampathak/course/book-labs/13-helm-certificates) | Helm, CRDs and operators | 28, 30 | To do |
 | [14 gateway-ingress](https://killercoda.com/saiyampathak/course/book-labs/14-gateway-ingress) | Gateway API, Ingress, TLS | 33, 34 | To do |

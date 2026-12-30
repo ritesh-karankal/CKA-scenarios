@@ -1,0 +1,23 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  labels:
+    run: unready
+  name: unready
+  namespace: book-cka-probes
+spec:
+  containers:
+  - image: nginx:1.28.0
+    name: unready
+    ports:
+    - name: http
+      containerPort: 80
+    readinessProbe:
+      httpGet:
+        path: /missing
+        port: http
+  tolerations:
+  - key: book-labs.example/pool
+    operator: Equal
+    value: apps
+    effect: NoSchedule

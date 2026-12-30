@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: LimitRange
+metadata:
+  name: container-limits
+  namespace: book-cka-probes
+spec:
+  limits:
+  - max:
+      memory: 256Mi
+    type: Container
